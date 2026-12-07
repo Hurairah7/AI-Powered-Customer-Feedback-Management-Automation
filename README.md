@@ -1,0 +1,2 @@
+# AI-Powered-Customer-Feedback-Management-Automation
+Built an AI feedback workflow in n8n. Form submissions are analyzed by an OpenAI-powered AI Agent, merged, and routed by a Switch node into complaint, compliment, or feature request categories. Records are created in Airtable, while complaint alerts go to Slack and Gmail. This personal project demonstrates AI integration and workflow automation. AI
